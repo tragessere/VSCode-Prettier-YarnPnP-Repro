@@ -9,5 +9,7 @@
     "**/.yarn": true,
     "**/.pnp.*": true
   },
-  "eslint.debug": true
+  "eslint.debug": true,
+  "eslint.nodePath": ".yarn/sdks",
+  "prettier.prettierPath": ".yarn/sdks/prettier/index.cjs"
 }
